@@ -91,7 +91,22 @@ Hay una amplia gama de frameworks para aplicaciones web disponibles que utilizan
 
 La utilización de un framerowk es necesaria, pero es muy importante escojer el framework según las necesidades del cada proyecto.
 
-Video muy resumido sobre php:https://www.youtube.com/watch?v=UnJQ7axRW1k
+Video muy resumido sobre que es php: https://www.youtube.com/watch?v=UnJQ7axRW1k
 
+
+****
+
+#Que es Lamp, wamp, manp? 
+
+####Lamp
+
+El acrónimo LAMP se refiere a un conjunto de subsistemas software necesarios para alcanzar una solución global, en este caso configurar sitios web o Servidores dinámicos con un esfuerzo reducido.
+
+Es decir la combinación de varios programas de codigo libre para crear un servidor. Las siglas significan lo siguiente:
+
+* Linux (Sistema operativo de codigo libre)
+* Apache (servidor web)
+* MySQL (gestor de bases de datos)
+* Perl, PHP, o Python (lenguajes de programación, en mi caso uso php)
 
 
