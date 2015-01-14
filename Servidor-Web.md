@@ -109,4 +109,13 @@ Es decir la combinación de varios programas de codigo libre para crear un servi
 * MySQL (gestor de bases de datos)
 * Perl, PHP, o Python (lenguajes de programación, en mi caso uso php)
 
+####Wamp
+
+Es lo mismo que lamp pero sobre windows 
+
+* Windows, como sistema operativo;
+* Apache, como servidor web;
+* MySQL, como gestor de bases de datos;
+* PHP (generalmente), Perl, o Python, como lenguajes de programación.
+
 
