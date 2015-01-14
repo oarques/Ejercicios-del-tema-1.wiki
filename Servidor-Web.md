@@ -118,4 +118,18 @@ Es lo mismo que lamp pero sobre windows
 * MySQL, como gestor de bases de datos;
 * PHP (generalmente), Perl, o Python, como lenguajes de programación.
 
+####Mamp
+
+Es lo mismo que wamp y Lamp pero sobre Mac
+
+* Mac OS X: Sistema operativo.
+* Apache: Servidor Web.
+* MySQL: Sistema Gestor de Bases de Datos.
+* PHP, Perl ó Python, lenguajes de programación usados para la creación de sitios web.
+
+****
+
+#Enumera los lenguages de programación para desarrollar web
+
+
 
