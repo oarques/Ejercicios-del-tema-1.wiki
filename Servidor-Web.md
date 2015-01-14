@@ -75,7 +75,23 @@ Porqué usar MySQL Server? MySQL Database Server es muy rápido, confiable y fá
 
 A continuación ponemos un ejemplo de paginas web utilizando php:
 
-![](http://grabilla.com/0510e-267c6705-0098-4960-838d-ccf737bce128.html)
+![](http://grabilla.com/0510e-267c6705-0098-4960-838d-ccf737bce128.png)
+
+####FRAMEWORKS
+
+Hay una amplia gama de frameworks para aplicaciones web disponibles que utilizan PHP, entre los más conocidos destacan:
+
+* CakePHP
+* Zend Framework
+* Symfony
+* Yii
+* CodeIgniter
+* Silex
+* Laravel
+
+La utilización de un framerowk es necesaria, pero es muy importante escojer el framework según las necesidades del cada proyecto.
+
+Video muy resumido sobre php:https://www.youtube.com/watch?v=UnJQ7axRW1k
 
 
 
