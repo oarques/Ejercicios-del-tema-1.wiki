@@ -311,6 +311,160 @@ La posibilidad de poder ser compilado en una variedad de computadoras, con pocos
 Un punto en contra es que tiene una detección pobre de errores, lo cual en ocasiones es problemático para los principiantes
 
 
+####C
+
+Uno de los lenguajes de programación más antiguos es el llamado lenguaje C, que fue creado en 1972 por Dennis Ritchie.
+
+Entre las características principales del lenguaje de programación que debemos conocer a la hora de crear un sitio web seran las siguientes:
+ 
+* En un principio fue un lenguaje ligado a UNIX, pero después se implementó en otros ambientes como Microsoft y MS-DOS y, además, adquirió el estándar ANSI y luego el ISO.
+ 
+* No es un lenguaje complejo como el Basic, el Cobol o el Pascal, pero es superior a un lenguaje de ensamble.
+ 
+* El lenguaje de programación C sirve para crear aplicaciones y software de sistemas.
+ 
+* Posee un conjunto completo de instrucciones de control, con los cuales se pueden definir todas las tareas dentro de un desarrollo web.
+ 
+* Con el lenguaje C se puede trabajar un programa en módulos lo que permite que se puedan compilar de modo independiente.
+ 
+* El lenguaje C trabaja con librerías de funciones en las que básicamente sólo se necesitan cambiar los valores dentro de una aplicación dada.
+ 
+* Lo importante también es la seguridad que ofrece C, ya que no entrega sólo los mecanismos básicos para tratar los datos que manipula con el hardware. Esto hace que sólo el programador pueda desarrollar el sistema.
+ 
+* Lo anterior hace que el código generado por el lenguaje C sea muy eficiente ya que los datos son tratados directamente por el hardware de números, caracteres y direcciones de los computadores.
+
+####Javascript
+
+JavaScript es el lenguaje de programación del lado cliente más utilizado.
+
+JavaScript permite, desde la programación de pequeños scripts, hasta programas orientados a objetos, con funciones y estructuras de datos muy complejas.
+
+JavaScript permite acceder a todos los elementos que forman la página Web, así como a sus propiedades (color de fondo, tamaño de texto, etc.), y modificarlos dinámicamente.
+
+JavaScript no es un lenguaje de programación propiamente dicho, es un  lenguaje orientado a documento, esto es, no se puede hacer un programa autónomo con JavaScript, tan sólo funcionará dentro de una página Web.
+
+Este lenguaje fue inventado por Netscape.
+
+1.- Java Script es un lenguaje de secuencias de comandos basado en objetos e interpretado. 
+
+2.- Aunque tiene menos capacidades que los lenguajes orientados a objetos de altas prestaciones como C++ y Java, Java Script es más que suficientemente eficiente para los propósitos para los que está creado. 
+
+3.- Java Script no es una versión reducida de cualquier otro lenguaje (sólo está relacionado, distante e indirectamente, con Java, por ejemplo), ni es una simplificación de ningún lenguaje. 
+
+4.- Java Script es un lenguaje limitado. Por ejemplo, no es posible escribir aplicaciones independientes en Java Script y la capacidad de lectura y escritura de archivos es mínima. 
+
+5.-Las secuencias de comandos de Java Script sólo pueden ejecutarse con un intérprete, que bien puede estar en un servidor Web o en un explorador de Web. 
+
+6.- Java Script es un lenguaje en el que no necesita declarar los tipos de datos. Esto significa que no es necesario declarar explícitamente los tipos de datos de las variables. De hecho, no es posible declarar explícitamente los tipos de datos en Java Script. Más aún, en muchos casos Java Script realiza conversiones, automáticamente, cuando son necesarias. Por ejemplo, si intenta agregar un número a un elemento que contiene texto (una cadena), el número se convierte en texto.
+
+####Objective-C
+
+Es un lenguaje de programación orientado a objetos y basado en mensajes, altamente dinámico. Este lenguaje consiste en un pequeño número de incrementos a ANSI C, y está caracterizado por su aplazamiento a muchas decisiones hasta que se cumple el tiempo de corrida del programa creado, soportando envíos dinámicos, escritura y carga dinámica.
+
+Estas características soportan muchos de los patrones de diseño que utiliza Cocoa, incluyendo la delegación, notificación, y Modelo Vista Controlador. Debido a que es una extensión del lenguaje C, y al contener código y librerías de C, incluso aquellas que están basadas en C++, puede trabajar con aplicaciones basadas en Cocoa, sin perder nada del desarrollo original.
+
+#####Objetos
+La unidad base de la actividad en todos los lenguajes orientados a objetos es el objeto – una entidad que asocia los datos con las operaciones que pueden ser hechas con esos datos. Objective-C provee un tipo de datos diferenciado, id, definido como un puntero a los datos de un objeto que permite trabajar con objetos. Un objeto puede ser declarado en el código de esta manera: id anObject; Para todas las construcciones orientadas a objetos de Objective-C, incluyendo los valores de retorno de los métodos, id, reemplaza el tipo de datos int, de C, como el tipo de datos de retorno por defecto.
+
+#####Escritura dinámica
+El tipo id es completamente ilimitado. Este tipo de datos dice muy poco acerca del objeto, indicando únicamente que el objeto es una entidad del sistema que puede responder a determinados mensajes y ser consultado para su comportamiento. Este tipo de comportamiento, conocido como “escritura dinámica”, permite al sistema encontrar la clase a la cual pertenece el objeto y determinar los mensajes necesarios para las llamadas de los métodos.
+
+#####Escritura estática
+Objective-C soporta la escritura estática, en la cual se declara una variable, usando un puntero a su tipo de clase, y no id, por ejemplo: NSObject *object; Esta declaración activará algún grado de chequeo de tiempo de compilación para generar advertencias (warnings), cuando no hay concordancia con un tipo de datos, y además cuando se usan métodos no implementados por una clase.
+
+#####Mensajes
+Los objetos en Objective-C son extremadamente autónomos, no son contenedores pasivos de comportamientos y estados, ni son datos y una colección de funciones que pueden ser aplicadas a los datos. Objective-C reafirma este concepto, permitiendo a cualquier mensaje- una solicitud para desarrollar una acción en particular- ser pasado a cualquier objeto.
+
+#####Estructura de un mensaje
+Las expresiones de mensajes en Objective-C son encerradas entre corchetes. La expresión consiste de las siguientes partes: el objeto al cual se le envía el mensaje (receptor), el nombre del mensaje, y opcionalmente algunos parámetros.
+
+#####Clases
+Los objetos en Objective-C son definidos en términos de una clase. Las nuevas clases de objetos son especificaciones de una clase más general. Cada clase nueva es la acumulación de las definiciones de la clase de la que hereda y puede expandir estas definiciones añadiendo nuevos métodos y variables o redefiniendo métodos existentes para realizar nuevas funcionalidades o expandir las heredadas.
+
+#####Definición de las clases
+En Objective-C, las clases son definidas en dos partes, usualmente separadas en dos archivos diferentes: - Una interfaz, la cual declara los métodos de las clases y las variables y nombra sus superclases. La interfaz usualmente es especificada en un archivo con la extensión .h, típico de los archivos cabecera de C. - Una implementación, la cual contiene el código que define los métodos de las clases. Por consenso, los archivos que contienen la implementación de una clase tienen una extensión .m
+
+#####Categorías
+Las categorías son una característica de Objective-C que permite la especialización de las clases sin la necesidad de utilizar la herencia. Las categorías pueden ser usadas para añadir comportamientos a clases existentes, sin tener que recompilarlas. Las instancias de clases especializadas adoptan los nuevos comportamientos. Incluso las instancias existentes y las instancias creadas y usadas completamente dentro de la implementación de las clases de Cocoa, adquieren el nuevo comportamiento.
+
+#####Protocolos
+Los protocolos de Objective-C son similares a las interfaces de Java. Los protocolos especifican los comportamientos de los objetos independientes de la clase de los objetos.
+
+#####Tiempo de corrida
+Objective-C incluye un sistema de tiempo de corrida similar en muchos sentidos a la Máquina Virtual de Java (JVM, del inglés Java Virtual Machine). El tiempo de corrida de Objective-C provee muchas de las características dinámicas de Objective-C y la carga dinámica de objetos. A diferencia de la JVM, el tiempo de corrida de Objective-C es pequeño y no provee características de seguridad. Es escrito en lenguaje C estándar.
+
+#####Fuentes
+Cocoa Programming. Autores: Scott Anguish, Erik M. Buck, Donald A. Yacktman. Publicado el 20 de septiembre de 2002.
+Cocoa_in_a_Nutshell. Autores: Michael Beam, James Duncan Davidson. Publicado en mayo de 2003.
+
+####Swift
+
+Swift es un lenguaje de programación creado por Apple con el compilador LLVM para los sistemas operativos OS X e iOS presentado el 2 de junio del 2014 en el WWDC 2014 junto con su manual. El lenguaje en un principio coexistirá con Objective-C lenguaje que maneja la plataforma de programación oficial de Apple Xcode y permite la edición de código en tiempo real de Cocoa y Cocoa Touch.
+
+#####Desde el Blog
+Apple ha apostado por el formato blog para promocionar y aleccionar a los desarrolladores de su nuevo lenguaje de programación basado en C pero que promete ser más rápido y con un flujo de trabajo más eficiente. El objetivo es convertir a los desarrolladores en expertos del lenguaje de programación de Apple a través de consejos, noticias, actualizaciones y mucho más. Para comenzar, en el blog han explicado cómo funcionará la compatibilidad de las aplicaciones creadas a través de Swift, los diferentes frameworks y demás. Una entrada muy interesante que hace presagiar una apertura, al menos en cuanto a desarrolladores, de la comunicación hacia una modernidad.
+
+#####Características
+Enfocado para aquellos que están empezando a programar totalmente compatible con Xcode, incluye guías y referencia para su compresión y las aplicaciones creadas con este lenguaje podrán ser enviadas a la App Store. Además, Swift ha sido construido para ser rápido según Apple usando un compilador LLVM de alto rendimiento que transforma el código de Swift en código nativo optimizado para sacar el máximo provecho del Mac, del iPhone o del iPad y del resto del hardware de la compañía.
+
+En esta línea, Swift recoge las mejores características de C y Objective-C como tipos, control de flujo u operadores e incluye algunas características enfocadas a la programación orientada a objetos como las clases y los protocolos así como otras características para hacer del código algo más expresivo:
+
+Cierres unificadas con punteros de función.
+Múltiples valores de retorno.
+Iteración rápida y concisa sobre un rango o una colección.
+Estructuras que soportan métodos, extensiones y protocolos.
+Patrones de programación como mapas o filtros.
+Swift es el resultado de las últimas investigaciones sobre los lenguajes de programación, combinada con décadas de experiencia en la construcción de plataformas de Apple. Un paso adelante que ha cogido por sorpresa a todos y que ha sido una de las grandes alegrías de la keynote de la WWDC 2014. Swift adopta los patrones de programación segura y añade características modernas que hacen que programar sea más fácil y flexible según la descripción que se ha recogido en iTunes.
+
+Según el vicepresidente de Ingeniería de Software de Apple Craig Federeghi, Swift es rápido, moderno y diseñado con seguridad. Es como Objetive-C, pero sin C.
+
+A pesar de que todo cambio suele generar resistencia, Apple ha hecho énfasis en que el objetivo es facilitar la vida al desarrollador. Es por esto que Swift cuenta con características que cumplen este fin, como un modo de vista previa o playground que permitirá pre-visualizar el código en ejecución. En su demostración, pudo apreciarse que Swift requiere que sea escrito menos código para construir una aplicación.
+
+El código de Swift puede ser editado en los frameworks Cocoa y Cocoa Touch. Por otro lado se asegura que será mucho más rápido que Objective-C ya que combina el rendimiento y la eficiencia de los lenguajes compilados con la sencillez y la interactividad de los populares lenguajes de scripting. Está optimizado para aprovechar al máximo las capacidades de tus dispositivos OS X y iOS.
+
+#####Historia
+El desarrollo de Swift se ha llevado a cabo durante 4 largos años en los que la compañía ha trabajado muy duro. Hay que destacar que gracias a este nuevo lenguaje de programación los de Cupertino también tratarán de limitar que se porten las aplicaciones a otras plataformas móviles, consiguiendo así cierta exclusividad. Como anécdota, debemos decir que durante la presentación de Swift Federeghi trató de llamar la atención de los asistentes señalando que podrían jugar y enredar todo lo que quisieran con su nuevo lenguaje de programación.
+
+Con Swift, Apple pone a disposición de los desarrolladores muchas más funcionalidades y más libertad a la hora de realizar su trabajo gracias a más de 4.000 APIs, entre las que encontramos la integración con Touch ID, integración con Siri, la posibilidad de crear filtros para la aplicación nativa de la cámara o nuevas APIs para iCloud entre otras muchas.
+
+##### Ejenplo de codigo
+![](http://grabilla.com/05112-f15f077e-30be-4405-9d7e-5de4036ecf6e.png)
 
 
 
+####Ruby
+
+Ruby es un lenguaje de programación interpretado, reflexivo y orientado a objetos, creado por el programador japonés Yukihiro Matz Matsumoto, quien comenzó a trabajar en Ruby en 1993, y lo presentó públicamente en 1995. Combina una sintaxis inspirada en Python, Perl con características de programación orientada a objetos similares a Smalltalk. Comparte también funcionalidad con otros lenguajes de programación como Lisp, Lua, Dylan y CLU. Ruby es un lenguaje de programación interpretado en una sola pasada y su implementación oficial es distribuida bajo una licencia de software libre.
+
+#####Objetivo
+El creador del lenguaje, Yukihiro "Matz" Matsumoto, ha dicho que Ruby está diseñado para la productividad y la diversión del desarrollador, siguiendo los principios de una buena interfaz de usuario. Sostiene que el diseño de sistemas necesita enfatizar las necesidades humanas más que las de la máquina.
+
+Ruby sigue el "principio de la menor sorpresa", lo que significa que el lenguaje debe comportarse de tal manera que minimice la confusión de los usuarios experimentados. Matz ha dicho que su principal objetivo era hacer un lenguaje que le divirtiera él mismo, minimizando el trabajo de programación y la posible confusión. Él ha dicho que no ha aplicado el principio de menor sorpresa al diseño de Ruby, pero sin embargo la frase se ha asociado al lenguaje de programación Ruby. La frase en sí misma ha sido fuente de controversia, ya que los no iniciados pueden tomarla como que la características de Ruby intentar ser similares a las características de otros lenguajes conocidos. En mayo de 2005 en una discusión en el grupo de noticias comp.lang.ruby, Matz trató de distanciar Ruby de la mencionada filosofía, explicando que cualquier elección de diseño será sorprendente para alguien, y que él usa un estándar personal de evaluación de la sorpresa. Si ese estándar personal se mantiene consistente habrá pocas sorpresas para aquellos familiarizados con el estándar
+
+#####Semántica
+Ruby es orientado a objetos: todos los tipos de datos son un objeto, incluidas las clases y tipos que otros lenguajes definen como primitivas, (como enteros, booleanos, y "nil"). Toda función es un método. Las variables siempre son referencias a objetos, no los objetos mismos. Ruby soporta herencia con enlace dinámico, mixins y métodos singleton (pertenecientes y definidos por un sola instancia más que definidos por la clase). A pesar de que Ruby no soporta herencia múltiple, la clases pueden importar módulos como mixins. La sintaxis procedural está soportada, pero todos los métodos definidos fuera del ámbito de un objeto son realmente métodos de la clase Object. Como esta clase es padre de todas las demás, los cambios son visibles para todas las clases y objetos.
+
+Ruby ha sido descrito como un lenguaje de programación multiparadigma: permite programación procedural (definiendo funciones y variables fuera de las clases haciéndolas parte del objeto raíz Object), con orientación a objetos, (todo es un objeto) o funcionalmente (tiene funciones anónimas, clausuras o closures, y continuations; todas las sentencias tiene valores, y las funciones devuelven la última evaluación). Soporta introspección, reflexión y metaprogramación, además de soporte para hilos de ejecución gestionados por el interprete. Ruby tiene tipificado dinámico, y soporta polimorfismo de tipos (permite tratar a subclases utilizando el interfaz de la clase padre). Ruby no requiere de polimorfismo de funciones (sobrecarga de funciones) al no ser fuertemente tipado (los parámetros pasados a un método pueden ser de distinta clase en cada llamada a dicho método).
+
+#####Características
+orientado a objetos
+cuatro niveles de ámbito de variable: global, clase, instancia y local.
+manejo de excepciones
+iteradores y clausuras o closures (pasando bloques de código)
+expresiones regulares nativas similares a las de Perl a nivel del lenguaje
+posibilidad de redefinir los operadores (sobrecarga de operadores)
+recolección de basura automática
+altamente portable
+Hilos de ejecución simultáneos en todas las plataformas usando green threads
+Carga dinámica de DLL/bibliotecas compartidas en la mayoría de las plataformas
+introspección, reflexión y metaprogramación
+amplia librería estándar
+soporta inyección de dependencias
+soporta alteración de objetos en tiempo de ejecución
+continuaciones y generadores
+Ruby actualmente no tiene soporte completo de Unicode, a pesar de tener soporte parcial para UTF-8.
+
+#####Sintaxis
+La sintaxis de Ruby es similar a la de Perl o Python. La definición de clases y métodos está definida por palabras clave. Sin embargo, en Perl, las variables no llevan prefijos. Cuando se usa, un prefijo indica el ámbito de las variables. La mayor diferencia con C y Perl es que las palabras clave son usadas para definir bloques de código sin llaves. Los saltos de línea son significativos y son interpretados como el final de una sentencia; el punto y coma tiene el mismo uso. De forma diferente que Python, la indentación no es significativa.
+
+Una de las diferencias entre Ruby y Python y Perl es que Ruby mantiene todas sus variables de instancia privadas dentro de las clases y solo la expone a través de métodos de acceso (attr_writer, attr_reader, etc). A diferencia de los métodos "getter" y "setter" de otros lenguajes como C++ o Java, los métodos de acceso en Ruby pueden ser escritos con una sola línea de código. Como la invocación de estos métodos no requiere el uso de parentesis, es trivial cambiar una variable de instancia en una función sin tocar una sola línea de código o refactorizar dicho código. Los descriptores de propiedades de Python son similares pero tienen una desventaja en el proceso de desarrollo. Si uno comienza en Python usando una instancia de variable expuesta públicamente y después cambia la implementación para usar una instancia de variable privada expuesta a través de un descriptor de propiedades, el código interno de la clase necesitará ser ajustado para usar la variable privada en vez de la propiedad pública. Ruby elimina está decisión de diseño obligando a todas las variables de instancia a ser privadas, pero también proporciona una manera sencilla de declarar métodos set y get. Esto mantiene el principio de que en Ruby no se puede acceder a los miembros internos de una clase desde fuera de esta; en lugar de esto se pasa un mensaje (se invoca un método) a la clase y recibe una respuesta.
