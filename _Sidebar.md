@@ -1,1 +1,1 @@
-[Conceptos basicos](https://github.com/oarques/Ejercicios-del-tema-1/wiki/Conceptos-basicos)
+[Conceptos basicos](https://github.com/oarques/Ejercicios-del-tema-1/wiki/Conceptos-basicos                   [codigos linux para instalar LAM en ubuntu server](https://github.com/oarques/Ejercicios-del-tema-1.wiki.git)
