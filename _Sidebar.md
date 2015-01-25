@@ -1,0 +1,1 @@
+[intalar]https://github.com/oarques/Ejercicios-del-tema-1/wiki/Codigos-de-Linux-para-instalar-manualmente-el-servicio-LAM-en-Ubuntu-server.
