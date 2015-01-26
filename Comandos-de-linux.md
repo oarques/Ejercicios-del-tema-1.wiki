@@ -14,4 +14,12 @@
 *   sudo cat
 
 
+***crear carpeta***
+* sudo touch
+
+
+***para instalar todos los paquetes de Lam***
+* sudo tasksel
+
+
               
