@@ -18,7 +18,7 @@
 * sudo touch
 
 
-***Para instalar todos los paquetes de Lam***
+***Para instalar todos los paquetes de LAM***
 * sudo tasksel
 
 
