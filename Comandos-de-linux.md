@@ -9,16 +9,16 @@
  
 
 
-***ver contenido de carpeta***
+***Ver contenido de carpeta***
 
 *   sudo cat
 
 
-***crear carpeta***
+***Crear carpeta***
 * sudo touch
 
 
-***para instalar todos los paquetes de Lam***
+***Para instalar todos los paquetes de Lam***
 * sudo tasksel
 
 
