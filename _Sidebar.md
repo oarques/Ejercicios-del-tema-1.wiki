@@ -1,3 +1,5 @@
+[Configuracion  para instalar Ftp en ubuntu server](https://github.com/oarques/Ejercicios-del-tema-1/wiki/Instalar-servicio-FTP-en-ubuntu-server)
+
 [Codigos linux](https://github.com/oarques/Ejercicios-del-tema-1/wiki/Comandos-de-linux)
 
 [Conceptos basicos](https://github.com/oarques/Ejercicios-del-tema-1/wiki/Conceptos-basicos)
