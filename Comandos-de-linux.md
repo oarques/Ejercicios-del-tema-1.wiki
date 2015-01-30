@@ -22,4 +22,7 @@
 * sudo tasksel
 
 
+***Sricpt***
+
+![](http://grabilla.com/0511e-219e11c3-7965-45f4-9403-2087b41a6a72.png)
               
