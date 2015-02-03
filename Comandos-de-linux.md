@@ -21,8 +21,17 @@
 ***Para instalar todos los paquetes de LAM***
 * sudo tasksel
 
+***
 
 ***Sricpt***
 
 ![](http://grabilla.com/0511e-219e11c3-7965-45f4-9403-2087b41a6a72.png)
-              
+
+
+***
+
+# Aprendiendo Linux (100 Ejercicios)
+
+[Preguntas y Respuestas](https://www.cesareox.com/docencia/apuntes/linux/#100)
+
+            
