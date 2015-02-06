@@ -30,6 +30,7 @@
 ![](http://grabilla.com/05205-d5ec3350-5e7b-4cc3-a726-e3fb972aafb5.png)
 ![](http://grabilla.com/05205-b1e7a5fb-9a6a-4dc2-bcbc-41ca949026a3.png)
 ![](http://grabilla.com/05205-79e7c28c-3780-4c93-84e3-b82927694843.png)
+
 ***
 
 # Aprendiendo Linux (100 Ejercicios)
