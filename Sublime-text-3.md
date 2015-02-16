@@ -40,6 +40,8 @@ Modificaremos:
 
 le daremos a grabar y nos generara una carpeta llamada ***sftp-config.json***
 
-le daremos los permisos a nuestra carpeta del servidor  y ya los tenemos.
+le daremos los permisos a nuestra carpeta del servidor
+
+seleccionaremos ***sftp/ftp*** upload folder y sincronizaremos con nuestro servidor en ambas direcciones.
 
 
