@@ -1,4 +1,6 @@
-[Sublimetext 3](https://github.com/oarques/Ejercicios-del-tema-1/wiki/Sublime-text-3)[Conceptos de servidor web](https://github.com/oarques/Ejercicios-del-tema-1/wiki/Servidor-Web)
+[Sublimetext 3](https://github.com/oarques/Ejercicios-del-tema-1/wiki/Sublime-text-3)
+
+[Conceptos de servidor web](https://github.com/oarques/Ejercicios-del-tema-1/wiki/Servidor-Web)
 
 [Configuracion  para instalar Ftp en ubuntu server](https://github.com/oarques/Ejercicios-del-tema-1/wiki/Instalar-servicio-FTP-en-ubuntu-server)
 
