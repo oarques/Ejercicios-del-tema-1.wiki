@@ -31,6 +31,19 @@ El protocolo IMAP es más moderno y ofrece más posibilidades que POP3. Por ejem
 * IMAP - Mail se almacena en el servidor de correo
 
 
+##SERVIDORES MICROSOFT EXCHANGE
+
+Una de las primeras reflexiones que tiene que hacer el dueño de una pyme, es que cuando opta por gestionar sus correo electrónico con un servidor POP3/IMAP, en realidad lo que está haciendo es optar por un producto que ha sido diseñado para el usuario doméstico y que por lo tanto, no recoge muchas de las características que son interesantes en el mundo corporativo.
+
+***¿De qué características estamos hablando?*** En primer lugar Exchange nos permite trabajar con varios buzones de forma simultánea, todos bajo el mismo nombre de dominio, a lo que hay que añadir una segunda característica básica: poder contar con un directorio común y unificado al que tienen acceso todos los usuarios de la empresa.
+En el terreno de la seguridad, un servidor Exchange nos ayuda a realizar copias de seguridad de todo el correo recibido, pudiendo recuperar mensajes con posterioridad, ofreciéndonos por otro herramientas que nos ayudan a implantar políticas de seguridad comunes (antispam, antivirus).
+
+Por otro lado, junto a la recepción de nuestro correo electrónico a través de programas como Microsoft Outlook o similares, Exchange nos ofrece un interfaz web para que podamos consultar nuestros mails de forma segura (acceso VPN si así lo deseamos) desde cualquier equipo, y por otro lado ofrece soluciones para los principales dispositivos móviles (iPhone, BlackBerry, etc.)
+Y por supuesto, no podíamos concluir este apartado sin hablar de las posibilidades que nos ofrece en el ámbito de la colaboración. El poder compartir agendas o el disponer de un espacio propio para compartir documentos (Sharepoint) constituye otra de las ventajas visibles que saltan a la palestra cuando se habla de este desarrollo.
+
+
+
+
 ##WEBMAIL
 
 Webmail, correo electrónico de sitio web, correo basado en web o correo web, es un servicio que permite acceder a tu cuenta de correo electrónico a través de una página web utilizando un navegador y sin descargar los mensajes al propio ordenador.
