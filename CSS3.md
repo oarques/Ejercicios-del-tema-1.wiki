@@ -48,3 +48,7 @@ resultado:
 Tambien se podria aplicar **nth-child(odd)** que seria para todos los hijos que sean impares.
 
 Y para **nth-child(even)** que seria para todo los hijos que sean pares.
+
+o tambien **first-child**, para el primer hijo
+**last-child**, para el ultimo y  **only-child**,  para el unico hijo. 
+
