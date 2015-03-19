@@ -44,3 +44,7 @@ uno de ellos ejemplo:
 resultado:
 
 ![](http://grabilla.com/05313-203ce451-50d7-4ae7-b086-aacb99bb7300.png)
+
+Tambien se podria aplicar **nth-child(odd)** que seria para todos los hijos que sean impares.
+
+Y para **nth-child(even)** que seria para todo los hijos que sean pares.
