@@ -52,3 +52,39 @@ Y para **nth-child(even)** que seria para todo los hijos que sean pares.
 o tambien **first-child**, para el primer hijo
 **last-child**, para el ultimo y  **only-child**,  para el unico hijo. 
 
+
+La propiedad **font**, asignada a los elementos < h1 > y < h2 >  nos permite declarar todos los estilos para
+el texto en una sola línea. Las propiedades que pueden ser declaradas usando font son: ***font-style, font-variant,
+font-weight, font-size/line-height, y font-family*** en este orden. Con estas reglas estamos cambiando el grosor,
+tamaño y tipo de letra del texto dentro de los elementos < h)1> y < h2 > a los valores que deseamos.
+
+![](http://grabilla.com/0531d-ab0524ef-d53c-4a61-9883-8fbcc2f8a2fa.png)
+
+La propiedad ***padding*** trabaja exactamente como **margin**. Cuatro valores pueden ser
+especificados: superior, derecho, inferior, izquierdo, en este orden. Si solo declaramos un valor, el mismo será
+asignado para todos los espacios alrededor del contenido del elemento. Si en cambio especificamos dos valores,
+entonces el primero será asignado como margen interno de la parte superior e inferior del contenido y el segundo valor
+será asignado al margen interno de los lados, izquierdo y derecho.
+
+Dentro de la barra de navegación hay una lista creada con las etiquetas < ul > y < li >. Por defecto, los ítems de una lista
+son posicionados unos sobre otros. Para cambiar este comportamiento y colocar cada opción del menú una al lado de la
+otra, referenciamos los elementos < li > dentro de este elemento < nav > en particular usando el selector #menu li, y luego
+asignamos a todos ellos el estilo ***display: inline-block*** para convertirlos en lo que se llama cajas inline. A diferencia de
+los elementos  block, los elementos afectados por el parámetro ***inline-block*** estandarizado en CSS3 no generan ningún
+salto de línea pero nos permiten tratarlos como elementos block y así declarar un valor de ancho determinado. Este
+parámetro también ajusta el tamaño del elemento de acuerdo con su contenido cuando el valor del ancho no fue
+especificado.
+En esta última regla también eliminamos el pequeño gráfico generado por defecto por los navegadores delante de cada
+opción del listado utilizando la propiedad ***list-style***.
+
+![](http://grabilla.com/0531d-5ae09197-d58b-4477-89a0-e2814f76eda6.png)
+
+
+La propiedad de CSS ***float*** es una de las propiedades más ampliamente utilizadas para aplicar el Modelo de Caja
+Tradicional. Hace que el elemento flote hacia un lado o al otro en el espacio disponible. Los elementos afectados por ***float***
+actúan como elementos  block (con la diferencia de que son ubicados de acuerdo al valor de esta propiedad y no el flujo
+normal del documento). Los elementos son movidos a izquierda o derecha en el área disponible, tanto como sea posible,
+respondiendo al valor de ***float***.
+
+La propiedad ***float*** mueve la caja al espacio disponible del lado especificado por su valor,
+**width** asigna un tamaño horizontal y **margin**, por supuesto, declara el margen del elemento
