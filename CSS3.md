@@ -88,3 +88,67 @@ respondiendo al valor de ***float***.
 
 La propiedad ***float*** mueve la caja al espacio disponible del lado especificado por su valor,
 **width** asigna un tamaño horizontal y **margin**, por supuesto, declara el margen del elemento
+
+
+### Bordes y Sombras
+
+**border-radius** nos permitira redondear los bordes.
+
+Si todas las esquinas tienen la misma curvatura podemos utilizar un solo
+valor. Sin embargo, como ocurre con las propiedades ***margin y padding***, podemos también declarar un valor diferente por
+cada una.Recorriendo la caja en dirección de las agujas del reloj, los valores se aplicarán en el siguiente orden: esquina
+superior izquierda, esquina superior derecha, esquina inferior derecha y esquina inferior izquierda. Los valores son siempre
+dados en dirección de las agujas del reloj, comenzando por la esquina superior izquierda
+
+Al igual que con margin o padding, border-radius puede también trabajar solo con dos valores. El primer valor será
+asignado a la primera y tercera equina (superior izquierda, inferior derecha), y el segundo valor a la segunda y cuarta esquina
+(superior derecha, inferior izquierda).
+También podemos dar forma a las esquinas declarando un segundo grupo de valores separados por una barra. Los
+valores a la izquierda de la barra representarán el radio horizontal mientras que los valores a la derecha representan el radio
+vertical. La combinación de estos valores genera una elipsis:
+
+![](http://grabilla.com/05406-bcde464d-b6aa-4728-a38d-31469bdb6886.png)
+
+**box-shadow** podremos aplicar sombras a nuestras cajas con una simple linea de codigo:
+
+![](http://grabilla.com/05406-7ef9fdef-7066-4939-82e7-4cf61851e9ef.png)
+
+La propiedad ***box-shadow*** necesita al menos tres valores. El primero,es el color. Este valor fue construido aquí utilizando la función rgb() y números decimales, pero podemos escribirlo en números
+hexadecimales también.Los siguientes dos valores, expresados en pixeles, establecen el desplazamiento de la sombra. Este desplazamiento
+puede ser positivo o negativo. Los valores indican, respectivamente, la distancia horizontal y vertical desde la sombra al
+elemento. Valores negativos posicionarán la sombra a la izquierda y arriba del elemento, mientras que valores positivos
+crearán la sombra a la derecha y debajo del elemento. Valores de 0 o nulos posicionarán la sombra exactamente detrás del
+elemento, permitiendo la posibilidad de crear un efecto difuminado a todo su alrededor.
+
+Un cuarto valor que se puede agregar a la propiedad ya estudiada es la distancia de difuminación. Con este efecto ahora
+la sombra lucirá real.
+
+![](http://grabilla.com/05406-c5f5c407-e9b6-4aa8-9d40-94abfdf9f8c2.png)
+
+Agregando otro valor más en pixeles al final de la propiedad desparramará la sombra. Este efecto cambia un poco la
+naturaleza de la sombra expandiendo el área que cubre. A pesar de que no recomendamos utilizar este efecto, puede ser
+aplicable en algunos diseños.
+
+El último valor posible para ***box-shadow*** no es un número sino más bien una palabra clave: inset. Esta palabra clave
+convierte a la sombra externa en una sombra interna, lo cual provee un efecto de profundidad al elemento afectado.
+
+**box-shadow: rgb(150,150,150) 5px 5px 10px inset;**
+
+IMPORTANTE: Las sombras no expanden el elemento o incrementan su tamaño, por lo que tendrá que controlar
+cuidadosamente que el espacio disponible es suficiente para que la sombra sea expuesta y correctamente dibujada en
+la pantalla.
+
+**Text-shadow** La propiedad ***box-shadow*** fue diseñada especialmente para ser aplicada en cajas. Si intenta aplicar este efecto
+a un elemento <span>, por ejemplo, la caja invisible ocupada por este elemento en la pantalla tendrá una sombra, pero no el
+contenido del elemento. Para crear sombras para figuras irregulares como textos, existe una propiedad especial llamada
+***text-shadow***
+
+![](http://grabilla.com/05406-f31d9201-ab4a-425d-aa19-237eef613aba.png)
+
+Los valores para ***text-shadow***son similares a los usados para ***box-shadow***. Podemos declarar el color de la sombra, la
+distancia horizontal y vertical de la sombra con respecto al objeto y el radio de difuminación.
+
+ej:una sombra azul fue aplicada al título de nuestra plantilla con una distancia de 3 pixeles y un radio de
+difuminación de 5.
+
+![](http://grabilla.com/05406-d1f9567b-cfc9-4afe-a1df-99899eee4ef9.png)
