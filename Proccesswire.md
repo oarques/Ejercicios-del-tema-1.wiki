@@ -1,0 +1,1 @@
+### Para saber configuar el wire mail smtp pincha [aqui](https://processwire.com/talk/topic/5704-wiremailsmtp/page-3)
