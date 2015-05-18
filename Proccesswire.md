@@ -17,5 +17,25 @@ Vamos a configuración de nuestro processwire.
 y en configuracion veremos que hay una pestaña nueva llamada expotersiteprofile la seleccionaremos y
 pondremos un nombre y la descargaremos.(nos creara un archivo zip).
 
+## Instalación en servidor ubuntu de PW con Bitnami desde un script.
+
+[script](https://processwire.com/talk/topic/9858-script-to-create-new-pw-in-bitnami-stack/?hl=bitnami)
+
+
+
+Pasos a tener en cuenta:
+
+1. Creamos un archivo llamado createWeb.sh y copiamos todo el el script.
+2. Le damos permisos a al archivo createWeb.sh
+3. Creamos nuestra carpeta en el servidor y apuntamos la contraseña que nos generar para la BD.
+4. Iremos htdocs y descargaremos y descomprimiremos el processwire y aremos una copia.
+5. Remobrar el archivo site-classic por site. recordar el comando es 'mv'.
+6. Cambiaremos permisos de intallacion.
+7. Renombrar el archivo  htaccess.txt  a .htaccess
+8. Ahora iremos a la intalacion Pw desde navegador.WWW.*****/nombreproycto.
+9. en la siguiente pantalla introduciremos la contraseña de la BD que nos ha generado antes.
+
+![](http://grabilla.com/05512-b01271dc-0dc0-408c-acdf-7cc57be015cf.png)
+
 
 
