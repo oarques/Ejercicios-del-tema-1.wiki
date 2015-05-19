@@ -33,9 +33,18 @@ Pasos a tener en cuenta:
 6. Cambiaremos permisos de intallacion.
 7. Renombrar el archivo  htaccess.txt  a .htaccess
 8. Ahora iremos a la intalacion Pw desde navegador.WWW.*****/nombreproycto.
-9. en la siguiente pantalla introduciremos la contraseña de la BD que nos ha generado antes.Y el nombre de BD que es le nombre del proyecto que le hemos dado.
+9. en la siguiente pantalla introduciremos la contraseña de la BD que nos ha generado antes.Y el nombre de BD que es le nombre del proyecto que le hemos dado , que es el mismo que para usuario BD.
 
-![](http://grabilla.com/05512-b01271dc-0dc0-408c-acdf-7cc57be015cf.png)
+![](http://grabilla.com/05513-5e9eec30-c421-4837-b6b0-d279b4049870.png)
+
+10. Le daremos nombre de usuario y contraseña para entrar en pw.
+11. ahora desde el servidor cambiaremos los permisos del config y find como indica las secuencias del script.
+
+![](http://grabilla.com/05513-1847fda2-1d94-4fb9-ae10-a699bc811a57.png)
+
+12. entraremos en el servidor en el archivo .htaccess y des-comentaremos la siguiete linea y le pondremos el nombre de nuestro proyecto.
+
+![](http://grabilla.com/05513-f3301b0f-419b-4c27-bf12-6da14cbab59a.png)
 
 
 
