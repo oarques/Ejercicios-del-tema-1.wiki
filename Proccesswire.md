@@ -33,7 +33,7 @@ Pasos a tener en cuenta:
 6. Cambiaremos permisos de intallacion.
 7. Renombrar el archivo  htaccess.txt  a .htaccess
 8. Ahora iremos a la intalacion Pw desde navegador.WWW.*****/nombreproycto.
-9. en la siguiente pantalla introduciremos la contraseña de la BD que nos ha generado antes.
+9. en la siguiente pantalla introduciremos la contraseña de la BD que nos ha generado antes.Y el nombre de BD que es le nombre del proyecto que le hemos dado.
 
 ![](http://grabilla.com/05512-b01271dc-0dc0-408c-acdf-7cc57be015cf.png)
 
