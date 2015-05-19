@@ -47,7 +47,7 @@ Pasos a tener en cuenta:
 
 ![](http://grabilla.com/05513-f3301b0f-419b-4c27-bf12-6da14cbab59a.png)
 
-En caso de que nos salga el error **This request was aborted because it appears to be forged.** : borrar del servidor la todo lo que hay dentro de las carpetas /cache, /logs, /sessions,
+En caso de que nos salga el error **This request was aborted because it appears to be forged.** : borrar del servidor  todo lo que hay dentro de las carpetas /cache, /logs, /sessions,
 
 
 
