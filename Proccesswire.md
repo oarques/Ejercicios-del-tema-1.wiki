@@ -25,7 +25,11 @@ pondremos un nombre y la descargaremos.(nos creara un archivo zip).
 
 Pasos a tener en cuenta:
 
-1. Creamos un archivo llamado createWeb.sh y copiamos todo el el script.
+1. Creamos un archivo llamado createWeb.sh y copiamos todo el el script.(donde pone PASSWORD al final del script lo sutituiermos por la de nuestro servidor en esta caso bitanmi.
+
+![](http://grabilla.com/05515-48c33589-167a-4106-8e24-b0077467b852.png)
+
+
 2. Le damos permisos a al archivo createWeb.sh
 3. Creamos nuestra carpeta en el servidor y apuntamos la contraseña que nos generar para la BD.
 4. Iremos htdocs y descargaremos y descomprimiremos el processwire y aremos una copia.
